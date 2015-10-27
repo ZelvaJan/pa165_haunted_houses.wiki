@@ -8,3 +8,9 @@ Existuje nekolik domu v kterych strasi podivna strasidla. Kazde strasidlo ma sve
 * Bc. Jakub Turcovský, učo 396141
 * Bc. Petr Škorňok, učo 396431
 * Bc. Petr Melicherík, učo 436302
+
+### Use Case Diagram
+[Viz. menu napravo](https://github.com/DrakMelisek/pa165_haunted_houses/wiki/Use-Case-Diagram)
+
+### Class Diagram
+[Viz. menu napravo](https://github.com/DrakMelisek/pa165_haunted_houses/wiki/Class-Diagram)

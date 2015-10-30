@@ -1,3 +1,3 @@
 # CLASS DIAGRAM
 
-![](https://www.dropbox.com/s/rd4j6782vrxgo20/classDiagram.png?dl=0)
+![](https://dl.dropboxusercontent.com/u/45520206/PA165_haunted_houses_Class%20Diagram.jpeg)
